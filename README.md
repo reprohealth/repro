@@ -31,6 +31,7 @@ The logo is `public/logo.png`; the favicon (`app/icon.png`, `app/apple-icon.png`
    - `supabase/migrations/202609080001_initial_schema.sql` (skip if already applied)
    - `supabase/migrations/202611170001_people_and_newsletter.sql`
    - `supabase/migrations/202612050001_security.sql` (rate limiting; **required** for admin sign-in)
+   - `supabase/migrations/202612060001_service_role_grants.sql` (table access for the server; **required** on newer Supabase projects)
 2. **Supabase Auth settings** (Authentication → Sign In / Providers → Email):
    - Turn **off** "Allow new users to sign up". Admins are added by hand.
    - Keep "Confirm email" on.

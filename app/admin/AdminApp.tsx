@@ -132,7 +132,6 @@ function Login({ onDone }: { onDone: (email: string) => void }) {
         <div className="field"><label htmlFor="a-pass">Password</label><input id="a-pass" className="input" type="password" name="password" autoComplete="current-password" required /></div>
         {error && <div className="notice err" role="alert">{error}</div>}
         <button className="btn btn-block" disabled={busy}>{busy && <span className="spinner" />} Sign in</button>
-        <p className="small muted" style={{ margin: 0 }}>Forgotten your password? Ask another admin to reset it in Supabase (Authentication → Users).</p>
       </form>
     </div>
   );
